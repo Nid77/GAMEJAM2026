@@ -12,9 +12,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: c7a2515c6d50fe44b9a28446afd88b70, type: 3}
   m_Name: Prolonged Droughts
   m_EditorClassIdentifier: Assembly-CSharp::ProblemData
-  title: Prolonged Droughts
-  questionText: 'Prolonged Droughts: Rivers are too low to cool machines or irrigate
-    crops.'
+  title: 'Prolonged Droughts:'
+  questionText: Rivers are too low to cool machines or irrigate crops.
   explosionCost:
     type: 1
     amount: 3

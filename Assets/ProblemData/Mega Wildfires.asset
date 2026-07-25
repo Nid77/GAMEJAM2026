@@ -12,8 +12,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: c7a2515c6d50fe44b9a28446afd88b70, type: 3}
   m_Name: Mega Wildfires
   m_EditorClassIdentifier: Assembly-CSharp::ProblemData
-  title: Mega Wildfires
-  questionText: 'Mega Wildfires: Heatwave causes fires threatening your storage warehouses.'
+  title: 'Mega Wildfires:'
+  questionText: Heatwave causes fires threatening your storage warehouses.
   explosionCost:
     type: 2
     amount: 3

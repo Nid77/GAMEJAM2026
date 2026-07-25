@@ -20,7 +20,11 @@ public class Problem : MonoBehaviour, IPointerClickHandler
     public void Update()
     {
         explodeTimer -= Time.deltaTime;
-        PopupSpawn.Instance.explosionSlider.value = explodeTimer;
+        if (PopupSpawn.Instance.currentProblem == this)
+        {
+            PopupSpawn.Instance.explosionSlider.value = explodeTimer;
+        }
+
         explosionSlider.value = timeForExplosion - explodeTimer;
         if (explodeTimer <= 0f)
         {
@@ -52,7 +56,10 @@ public class Problem : MonoBehaviour, IPointerClickHandler
     {
         ResourceManager.Instance.Modify(data.explosionCost.type, -data.explosionCost.amount);
         ProblemSpawner.Instance.NotifyProblemResolved(this);
-        PopupSpawn.Instance.gameObject.SetActive(false);
+        if (PopupSpawn.Instance.currentProblem == this)
+        {
+            PopupSpawn.Instance.gameObject.SetActive(false);
+        }
         Destroy(transform.parent.gameObject); // destroy the problem prefab
     }
 }

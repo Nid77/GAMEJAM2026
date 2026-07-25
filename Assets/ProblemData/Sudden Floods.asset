@@ -12,9 +12,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: c7a2515c6d50fe44b9a28446afd88b70, type: 3}
   m_Name: Sudden Floods
   m_EditorClassIdentifier: Assembly-CSharp::ProblemData
-  title: Sudden Floods
-  questionText: 'Sudden Floods: Historic floods hit your industrial zone. Production
-    stopped.'
+  title: 'Sudden Floods:'
+  questionText: Historic floods hit your industrial zone. Production stopped.
   explosionCost:
     type: 1
     amount: 3
