@@ -10,27 +10,30 @@ MonoBehaviour:
   m_Enabled: 1
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: c7a2515c6d50fe44b9a28446afd88b70, type: 3}
-  m_Name: Tsunami
+  m_Name: Sudden Floods
   m_EditorClassIdentifier: Assembly-CSharp::ProblemData
-  title: Tsunami
+  title: Sudden Floods
   questionText: 'Sudden Floods: Historic floods hit your industrial zone. Production
     stopped.'
+  explosionCost:
+    type: 1
+    amount: 3
   image: {fileID: 0}
   answers:
   - answerText: Build urgent concrete dams and buy industrial pumps.
     costs:
     - type: 0
-      amount: 100
+      amount: 1
     effects: []
   - answerText: Slowly evacuate machines; stop production for 3 months.
     costs:
     - type: 1
-      amount: 150
+      amount: 2
     - type: 2
-      amount: 50
+      amount: 1
     effects: []
   - answerText: 'Dynamite river banks to flood nearby farms and save the factory. '
     costs:
     - type: 2
-      amount: 50
+      amount: 2
     effects: []

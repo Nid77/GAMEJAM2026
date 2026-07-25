@@ -9,6 +9,8 @@ public class PopupSpawn : MonoBehaviour
     [SerializeField] private TMP_Text questionText;
     [SerializeField] private TMP_Text costText;
     [SerializeField] private Transform answers;
+    [SerializeField] public Slider explosionSlider;
+
     public GameObject answerButtonPrefab;
     public GameObject buttonLinePrefab;
 
@@ -29,6 +31,8 @@ public class PopupSpawn : MonoBehaviour
         currentProblem = problem;
         ProblemData data = problem.data;
         gameObject.SetActive(false);
+
+        explosionSlider.maxValue = problem.explodeTimer;
 
         foreach(Transform line in answers)
         {

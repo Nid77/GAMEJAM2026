@@ -1,10 +1,12 @@
 using UnityEngine;
 using System;
+using System.Collections.Generic;
 using Random = UnityEngine.Random;
 
 public class ProblemZone : MonoBehaviour
 {
     public int weight = 1; // pondération pour le spawner (zones plus/moins actives)
+    [SerializeField] public List<ProblemData> problemPool;
 
     private Collider2D zoneCollider;
 
