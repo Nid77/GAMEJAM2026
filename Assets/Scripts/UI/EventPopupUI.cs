@@ -36,7 +36,7 @@ public class EventPopupUI : MonoBehaviour
             cooldownSlider.value = timeRemaining / cooldownDuration;
         
         if (timeRemaining <= 0f)
-            Close(); // le joueur n'a pas répondu à temps, pas de pénalité, pas de bonus
+            panel.Hide();
     }
 
     // Branché sur RandomEventManager.OnNewEvent dans UIManager
