@@ -13,8 +13,22 @@ public class TabManager : MonoBehaviour
 
     [SerializeField] private List<Tab> tabs;
 
+    public static TabManager Instance;
+
+    private void Awake()
+    {
+        if (Instance != null)
+        {
+            Destroy(gameObject);
+            return;
+        }
+
+        Instance = this;
+    }
+
     private void Start()
     {
+
         foreach (var tab in tabs)
         {
             Tab capturedTab = tab;
@@ -30,6 +44,7 @@ public class TabManager : MonoBehaviour
             
             if (tab == selected){
                 tab.panel.SetActive(true);
+                tab.panel.SetActive(true);
                 tab.button.interactable = false;
             }
             else{
@@ -39,5 +54,10 @@ public class TabManager : MonoBehaviour
 
         }
             
+    }
+
+    public static void ShowFirstTab()
+    {
+        Instance.ShowTab(Instance.tabs[0]);
     }
 }

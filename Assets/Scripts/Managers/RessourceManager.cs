@@ -4,7 +4,7 @@ using System;
 using UnityEngine.UI;
 
 
-public enum ResourceType { Money, Time, Population, Research } // adapte selon ton jeu
+public enum ResourceType { Money, Time, Population, NaturalResources }
 
 public class ResourceManager : MonoBehaviour
 {

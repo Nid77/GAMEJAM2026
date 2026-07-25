@@ -40,4 +40,9 @@ public class GameManager : MonoBehaviour
         IsGameOver = true;
         OnGameOver?.Invoke();
     }
+
+    public void Quit()
+    {
+        Application.Quit();
+    }
 }

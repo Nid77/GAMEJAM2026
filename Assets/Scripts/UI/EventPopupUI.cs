@@ -7,7 +7,7 @@ public class EventPopupUI : MonoBehaviour
     [Header("Refs UI")]
     [SerializeField] private GameObject panel;
     [SerializeField] private TMP_Text questionText;
-    [SerializeField] private Slider cooldownSlider; // optionnel, pour visualiser le temps restant
+    [SerializeField] private Slider cooldownSlider;
     [SerializeField] private Button yesButton;
     [SerializeField] private Button noButton;
 
@@ -21,16 +21,16 @@ public class EventPopupUI : MonoBehaviour
         panel.SetActive(false);
         yesButton.onClick.AddListener(() => Answer(true));
         noButton.onClick.AddListener(() => Answer(false));
+        timeRemaining = cooldownDuration;
     }
 
     private void Update()
     {
-        if (!eventActive) return;
-
         timeRemaining -= Time.deltaTime;
+
         if (cooldownSlider != null)
             cooldownSlider.value = timeRemaining / cooldownDuration;
-
+        
         if (timeRemaining <= 0f)
             Close(); // le joueur n'a pas répondu à temps, pas de pénalité, pas de bonus
     }
@@ -41,6 +41,7 @@ public class EventPopupUI : MonoBehaviour
         questionText.text = data.questionText;
         timeRemaining = cooldownDuration;
         eventActive = true;
+        timeRemaining = cooldownDuration;
         panel.SetActive(true);
     }
 
@@ -54,5 +55,6 @@ public class EventPopupUI : MonoBehaviour
     {
         eventActive = false;
         panel.SetActive(false);
+        TabManager.ShowFirstTab(); // revenir à l'onglet principal
     }
 }
