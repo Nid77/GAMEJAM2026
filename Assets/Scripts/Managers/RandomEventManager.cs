@@ -27,6 +27,7 @@ public class RandomEventManager : MonoBehaviour
 
     private void TriggerNewEvent()
     {
+        Debug.Log("RandomEventManager: Triggering new event");
         currentEvent = eventPool[UnityEngine.Random.Range(0, eventPool.Count)];
         cooldownTimer = cooldownDuration;
         timeWhenQuestionAppeared = Time.time;

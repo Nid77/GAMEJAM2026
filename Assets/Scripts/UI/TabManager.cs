@@ -14,6 +14,7 @@ public class TabManager : MonoBehaviour
     [SerializeField] private List<Tab> tabs;
 
     public static TabManager Instance;
+    public static Tab CurrentTab { get; private set; }
 
     private void Awake()
     {
@@ -40,15 +41,15 @@ public class TabManager : MonoBehaviour
 
     private void ShowTab(Tab selected)
     {
+        CurrentTab = selected;
         foreach (var tab in tabs){
             
             if (tab == selected){
-                tab.panel.SetActive(true);
-                tab.panel.SetActive(true);
+                tab.panel.Show();
                 tab.button.interactable = false;
             }
             else{
-                tab.panel.SetActive(false);
+                tab.panel.Hide();
                 tab.button.interactable = true;
             }
 

@@ -18,7 +18,7 @@ public class EventPopupUI : MonoBehaviour
 
     private void Awake()
     {
-        panel.SetActive(false);
+        panel.Hide();
         yesButton.onClick.AddListener(() => Answer(true));
         noButton.onClick.AddListener(() => Answer(false));
         timeRemaining = cooldownDuration;
@@ -26,6 +26,10 @@ public class EventPopupUI : MonoBehaviour
 
     private void Update()
     {
+        if (!eventActive) { panel.Hide(); return; }
+        if (TabManager.CurrentTab != null && TabManager.CurrentTab.panel == panel)
+            panel.Show();
+
         timeRemaining -= Time.deltaTime;
 
         if (cooldownSlider != null)
@@ -42,7 +46,6 @@ public class EventPopupUI : MonoBehaviour
         timeRemaining = cooldownDuration;
         eventActive = true;
         timeRemaining = cooldownDuration;
-        panel.SetActive(true);
     }
 
     private void Answer(bool yes)
@@ -54,7 +57,6 @@ public class EventPopupUI : MonoBehaviour
     private void Close()
     {
         eventActive = false;
-        panel.SetActive(false);
         TabManager.ShowFirstTab(); // revenir à l'onglet principal
     }
 }
