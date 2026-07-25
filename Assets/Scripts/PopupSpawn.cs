@@ -7,12 +7,15 @@ public class PopupSpawn : MonoBehaviour
     public ProblemData problemData;
     public static PopupSpawn Instance { get; private set; }
     [SerializeField] private TMP_Text questionText;
+    [SerializeField] private TMP_Text titleText;
     [SerializeField] private TMP_Text costText;
     [SerializeField] private Transform answers;
+    [SerializeField] public Slider explosionSlider;
+
     public GameObject answerButtonPrefab;
     public GameObject buttonLinePrefab;
 
-    private Problem currentProblem;
+    public Problem currentProblem;
   
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Awake()
@@ -30,6 +33,8 @@ public class PopupSpawn : MonoBehaviour
         ProblemData data = problem.data;
         gameObject.SetActive(false);
 
+        explosionSlider.maxValue = problem.explodeTimer;
+
         foreach(Transform line in answers)
         {
             for (int i = line.childCount - 1; i >= 0; i--)
@@ -44,6 +49,8 @@ public class PopupSpawn : MonoBehaviour
         
         problemData = data;
         questionText.text = problemData.questionText;
+        titleText.text = problemData.title;
+        costText.text = "";
         gameObject.SetActive(true);
 
         GameObject currentLine = Instantiate(buttonLinePrefab, answers);
@@ -51,7 +58,7 @@ public class PopupSpawn : MonoBehaviour
 
         for (int i = 0; i < problemData.answers.Count; i++)
         {
-            if (i == 2)
+            if (i > 0)
             {
                 currentLine = Instantiate(buttonLinePrefab, answers);
             }

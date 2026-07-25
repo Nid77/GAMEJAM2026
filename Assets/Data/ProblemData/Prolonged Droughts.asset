@@ -1,0 +1,36 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c7a2515c6d50fe44b9a28446afd88b70, type: 3}
+  m_Name: Prolonged Droughts
+  m_EditorClassIdentifier: Assembly-CSharp::ProblemData
+  title: 'Prolonged Droughts:'
+  questionText: Rivers are too low to cool machines or irrigate crops.
+  explosionCost:
+    type: 1
+    amount: 3
+  image: {fileID: 0}
+  answers:
+  - answerText: Import water via tanker trucks from wet regions.
+    costs:
+    - type: 0
+      amount: 2
+    effects: []
+  - answerText: Cut production by 80%; work only at night for 2 years.
+    costs:
+    - type: 1
+      amount: 2
+    effects: []
+  - answerText: Drill illegal deep wells to drain non-renewable fossil aquifers.
+    costs:
+    - type: 2
+      amount: 2
+    effects: []

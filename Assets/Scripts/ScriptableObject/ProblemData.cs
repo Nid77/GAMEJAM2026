@@ -7,6 +7,7 @@ public class ProblemData : ScriptableObject
 {
     public string title;
     [TextArea] public string questionText;
+    public ResourceCost explosionCost; // ce que ça coûte si on ne résout pas le problème
     public Image image;
     public List<ProblemAnswer> answers;
 }
