@@ -8,10 +8,32 @@ public class Problem : MonoBehaviour, IPointerClickHandler
     public ProblemData data;
     [SerializeField] public float timeForExplosion = 5f;
     [SerializeField] private Slider explosionSlider;
+    [SerializeField] private AudioClip explosionSound;
+    [SerializeField] private Image problemImage;
+    [SerializeField] private Sprite[] sprites;
+
+    [SerializeField] private Image fillSprite;
+    [SerializeField] private Color[] colors;
     public float explodeTimer;
 
     private void Start()
     {   
+        switch (data.explosionCost.type)
+        {
+            case ResourceType.Money:
+                problemImage.sprite = sprites[0];
+                fillSprite.color = colors[0];
+                break;
+            case ResourceType.Population:
+                problemImage.sprite = sprites[1];
+                fillSprite.color = colors[1];
+                break;
+            case ResourceType.Time:
+                problemImage.sprite = sprites[2];
+                fillSprite.color = colors[2];
+                break;
+            // Add more cases as needed
+        }
         timeForExplosion = ProblemSpawner.Instance.explosionTimers[ProblemSpawner.Instance.currentStage];
         explodeTimer = timeForExplosion;
         explosionSlider.maxValue = explodeTimer;
@@ -35,6 +57,7 @@ public class Problem : MonoBehaviour, IPointerClickHandler
     {   
         //Debug.Log("Problem clicked");
         //1Debug.Log("Question : " + data.questionText);
+        SoundManager.Instance.Play(SoundManager.Instance.clickSound);
         PopupSpawn.Instance.UpdatePopup(this);
     }
 
@@ -60,6 +83,7 @@ public class Problem : MonoBehaviour, IPointerClickHandler
         {
             PopupSpawn.Instance.gameObject.SetActive(false);
         }
+        SoundManager.Instance.Play(explosionSound);
         Destroy(transform.parent.gameObject); // destroy the problem prefab
     }
 }

@@ -1,0 +1,38 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c7a2515c6d50fe44b9a28446afd88b70, type: 3}
+  m_Name: International Climate Summits
+  m_EditorClassIdentifier: Assembly-CSharp::ProblemData
+  title: 'International Climate Summits:'
+  questionText: New treaties impose strict emission quotas under threat of sanctions.
+  explosionCost:
+    type: 0
+    amount: 3
+  image: {fileID: 0}
+  answers:
+  - answerText: Fund a powerful lobby to weaken rules or get national exemptions.
+    costs:
+    - type: 0
+      amount: 1
+    effects: []
+  - answerText: Ignore the treaty, betting major countries will withdraw within 5
+      years.
+    costs:
+    - type: 1
+      amount: 1
+    effects: []
+  - answerText: Move polluting steps to non-signatory countries and ship products
+      back.
+    costs:
+    - type: 2
+      amount: 1
+    effects: []

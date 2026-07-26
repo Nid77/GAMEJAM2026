@@ -6,6 +6,7 @@ public class StartButton : MonoBehaviour, IPointerClickHandler, IPointerEnterHan
 {
     public void OnPointerClick(PointerEventData eventData)
     {
+        SoundManager.Instance.Play(SoundManager.Instance.clickSound);
         UnityEngine.SceneManagement.SceneManager.LoadScene("Game");
     }
     public void OnPointerEnter(PointerEventData eventData)

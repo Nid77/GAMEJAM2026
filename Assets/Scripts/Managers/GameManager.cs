@@ -7,6 +7,7 @@ public class GameManager : MonoBehaviour
 
     [SerializeField] private float totalCountdown = 300f; // durée totale de la partie
     [SerializeField] private GameObject gameOverPanel; // 
+    [SerializeField] private AudioClip gameOverSound;
     private float currentTime;
     public bool IsGameOver { get; private set; }
 
@@ -44,6 +45,7 @@ public class GameManager : MonoBehaviour
 
     public void GameOver()
     {
+        SoundManager.Instance.PlayMusic(gameOverSound);
         gameOverPanel.SetActive(true);
     }
 

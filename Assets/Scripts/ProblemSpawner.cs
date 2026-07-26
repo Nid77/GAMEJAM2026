@@ -1,5 +1,6 @@
 using UnityEngine;
 using System.Collections.Generic;
+using TMPro;
 
 
 public class ProblemSpawner : MonoBehaviour
@@ -9,6 +10,7 @@ public class ProblemSpawner : MonoBehaviour
     [SerializeField] private GameObject problemPrefab;
 
     [SerializeField] private float stageInterval = 60f;
+    [SerializeField] private TMP_Text StageText;
     [SerializeField] private int startingStage = 0;
     public int currentStage = 0;
     [SerializeField] private int maxActiveProblems = 8;
@@ -47,6 +49,7 @@ public class ProblemSpawner : MonoBehaviour
         {
             stageTimer = 0f;
             currentStage++;
+            StageText.text = "Stage " + (currentStage + 1)+":";
         }
     }
 

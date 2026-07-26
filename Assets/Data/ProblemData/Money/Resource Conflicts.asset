@@ -10,26 +10,27 @@ MonoBehaviour:
   m_Enabled: 1
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: c7a2515c6d50fe44b9a28446afd88b70, type: 3}
-  m_Name: Prolonged Droughts
+  m_Name: Resource Conflicts
   m_EditorClassIdentifier: Assembly-CSharp::ProblemData
-  title: 'Prolonged Droughts:'
-  questionText: Rivers are too low to cool machines or irrigate crops.
+  title: 'Resource Conflicts:'
+  questionText: Local farmers accuse you of monopolizing water and land.
   explosionCost:
-    type: 1
+    type: 0
     amount: 3
   image: {fileID: 0}
   answers:
-  - answerText: Import water via tanker trucks from wet regions.
+  - answerText: Buy all nearby water rights and farmland at gold prices.
     costs:
     - type: 0
       amount: 2
     effects: []
-  - answerText: Cut production by 80%; work only at night for 2 years.
+  - answerText: Enter long legal negotiations for quotas, slowing production.
     costs:
     - type: 1
       amount: 2
     effects: []
-  - answerText: Drill illegal deep wells to drain non-renewable fossil aquifers.
+  - answerText: Pump day and night to stockpile water in makeshift tanks before limits
+      apply.
     costs:
     - type: 2
       amount: 2

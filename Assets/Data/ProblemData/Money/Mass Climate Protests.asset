@@ -1,0 +1,39 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c7a2515c6d50fe44b9a28446afd88b70, type: 3}
+  m_Name: Mass Climate Protests
+  m_EditorClassIdentifier: Assembly-CSharp::ProblemData
+  title: 'Mass Climate Protests:'
+  questionText: Thousands block your HQ demanding an end to pollution.
+  explosionCost:
+    type: 0
+    amount: 3
+  image: {fileID: 0}
+  answers:
+  - answerText: Hire private security to clear the site and ensure continuity.
+    costs:
+    - type: 0
+      amount: 1
+    - type: 1
+      amount: 1
+    effects: []
+  - answerText: Negotiate with leaders for weeks, pausing all strategic decisions.
+    costs:
+    - type: 1
+      amount: 2
+    effects: []
+  - answerText: Promise to plant 1 million trees on public land (with no real intent
+      to do so).
+    costs:
+    - type: 2
+      amount: 1
+    effects: []

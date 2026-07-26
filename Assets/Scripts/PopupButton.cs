@@ -7,6 +7,7 @@ public class PopupButton : MonoBehaviour, IPointerClickHandler, IPointerEnterHan
 {
     public void OnPointerClick(PointerEventData eventData)
     {
+        SoundManager.Instance.Play(SoundManager.Instance.clickSound);
         PopupSpawn.Instance.OnAnswerSelected(transform.GetSiblingIndex()+transform.parent.GetSiblingIndex());
     }
 

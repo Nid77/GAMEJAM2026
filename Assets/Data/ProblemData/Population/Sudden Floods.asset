@@ -15,7 +15,7 @@ MonoBehaviour:
   title: 'Sudden Floods:'
   questionText: Historic floods hit your industrial zone. Production stopped.
   explosionCost:
-    type: 1
+    type: 2
     amount: 3
   image: {fileID: 0}
   answers:

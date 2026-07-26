@@ -10,29 +10,27 @@ MonoBehaviour:
   m_Enabled: 1
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: c7a2515c6d50fe44b9a28446afd88b70, type: 3}
-  m_Name: Sudden Floods
+  m_Name: Insurance Market Collapse
   m_EditorClassIdentifier: Assembly-CSharp::ProblemData
-  title: 'Sudden Floods:'
-  questionText: Historic floods hit your industrial zone. Production stopped.
+  title: 'Insurance Market Collapse:'
+  questionText: Insurers refuse to cover your risk-zone sites.
   explosionCost:
     type: 1
     amount: 3
   image: {fileID: 0}
   answers:
-  - answerText: Build urgent concrete dams and buy industrial pumps.
+  - answerText: Pay huge premiums to foreign reinsurers who still accept the risk.
     costs:
     - type: 0
       amount: 1
     effects: []
-  - answerText: Slowly evacuate machines; stop production for 3 months.
+  - answerText: Gradually close risky sites over 15 years as they become unusable.
     costs:
     - type: 1
-      amount: 2
-    - type: 2
       amount: 1
     effects: []
-  - answerText: 'Dynamite river banks to flood nearby farms and save the factory. '
+  - answerText: Sell risky land to the State for precarious housing using local wood.
     costs:
     - type: 2
-      amount: 2
+      amount: 1
     effects: []

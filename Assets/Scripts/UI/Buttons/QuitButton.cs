@@ -6,6 +6,7 @@ public class QuitButton : MonoBehaviour, IPointerClickHandler, IPointerEnterHand
 {
     public void OnPointerClick(PointerEventData eventData)
     {
+        SoundManager.Instance.Play(SoundManager.Instance.clickSound);
         Application.Quit();
     }
     public void OnPointerEnter(PointerEventData eventData)

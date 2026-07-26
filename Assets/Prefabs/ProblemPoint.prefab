@@ -36,8 +36,8 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: 0, y: 0}
-  m_SizeDelta: {x: 30, y: 30}
+  m_AnchoredPosition: {x: 0, y: 10}
+  m_SizeDelta: {x: 60, y: 60}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!58 &8957675095311749261
 CircleCollider2D:
@@ -90,6 +90,17 @@ MonoBehaviour:
   data: {fileID: 11400000, guid: ac5948d2aece97e4ebfd01dc675c0b32, type: 2}
   timeForExplosion: 5
   explosionSlider: {fileID: 3515790818251645138}
+  explosionSound: {fileID: 8300000, guid: e039b4ecb1b143540bacd6749b7c4c8c, type: 3}
+  problemImage: {fileID: 606922648304038404}
+  sprites:
+  - {fileID: -2765510527357230697, guid: 410de471e0660c648a7e3364d676cd1e, type: 3}
+  - {fileID: 6457346332051986587, guid: 454d761553cdca044b94778a03f8dbdc, type: 3}
+  - {fileID: 7819286290684491479, guid: 47c1af2f2779be545a973ffe480fff7d, type: 3}
+  fillSprite: {fileID: 7417405536658452254}
+  colors:
+  - {r: 0.7018198, g: 0.7169812, b: 0, a: 1}
+  - {r: 0.17128941, g: 0.06448024, b: 0.6509434, a: 1}
+  - {r: 0, g: 0.4433962, b: 0.03924956, a: 1}
   explodeTimer: 5
 --- !u!222 &1633526308661982757
 CanvasRenderer:
@@ -119,9 +130,9 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_Sprite: {fileID: -4205624841535225538, guid: 3af295724c009ef4ba2f07cadfce677e, type: 3}
+  m_Sprite: {fileID: 6457346332051986587, guid: 454d761553cdca044b94778a03f8dbdc, type: 3}
   m_Type: 0
-  m_PreserveAspect: 0
+  m_PreserveAspect: 1
   m_FillCenter: 1
   m_FillMethod: 4
   m_FillAmount: 1
@@ -164,7 +175,7 @@ RectTransform:
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
   m_AnchoredPosition: {x: 0, y: 0}
-  m_SizeDelta: {x: 50, y: 50}
+  m_SizeDelta: {x: 100, y: 100}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &3515790818251645138
 MonoBehaviour:
@@ -282,7 +293,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_Sprite: {fileID: 10913, guid: 0000000000000000f000000000000000, type: 0}
+  m_Sprite: {fileID: 8288426215254106694, guid: 1d448ebf20a3ef444afdf6e8a9823069, type: 3}
   m_Type: 3
   m_PreserveAspect: 0
   m_FillCenter: 1

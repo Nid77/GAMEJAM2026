@@ -1,0 +1,41 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c7a2515c6d50fe44b9a28446afd88b70, type: 3}
+  m_Name: Industrial Fire & Toxic Smoke
+  m_EditorClassIdentifier: Assembly-CSharp::ProblemData
+  title: 'Industrial Fire & Toxic Smoke:'
+  questionText: Chemical fire sends toxic smoke toward a nearby city.
+  explosionCost:
+    type: 1
+    amount: 3
+  image: {fileID: 0}
+  answers:
+  - answerText: Use expensive special foam and import emergency air filters for the
+      city.
+    costs:
+    - type: 0
+      amount: 2
+    effects: []
+  - answerText: Let the fire burn slowly for days to avoid explosion, extending toxic
+      smoke.
+    costs:
+    - type: 1
+      amount: 2
+    - type: 2
+      amount: 1
+    effects: []
+  - answerText: Flood the zone with river water, risking chemical runoff into the
+      ecosystem
+    costs:
+    - type: 2
+      amount: 2
+    effects: []

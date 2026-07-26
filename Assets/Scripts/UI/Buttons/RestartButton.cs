@@ -6,6 +6,7 @@ public class RestartButton : MonoBehaviour, IPointerClickHandler, IPointerEnterH
 {
     public void OnPointerClick(PointerEventData eventData)
     {
+        SoundManager.Instance.Play(SoundManager.Instance.clickSound);
         GameManager.Instance.Restart();
     }
     public void OnPointerEnter(PointerEventData eventData)
