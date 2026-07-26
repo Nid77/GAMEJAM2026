@@ -45,6 +45,25 @@ public class ResourceManager : MonoBehaviour
 
     public void Modify(ResourceType type, float delta)
     {
+
+        switch (type)
+        {
+            case ResourceType.Money:
+                if (Get(ResourceType.Money) + delta > startingMoney)
+                    return;
+                break;
+            case ResourceType.Population:
+                if (Get(ResourceType.Population) + delta > startingPopulation)
+                    return;
+                break;
+            case ResourceType.Time:
+                if (Get(ResourceType.Time) + delta > startingTime)
+                    return;
+                break;
+            default:
+                break;
+        }
+
         resources[type] = Get(type) + delta;
         resourceSliders[type].value = resources[type];
         Debug.Log($"ResourceManager: {type} changed by {delta}, new value: {resources[type]}");
