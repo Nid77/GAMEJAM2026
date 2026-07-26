@@ -47,6 +47,7 @@ public class ResourceManager : MonoBehaviour
     {
         resources[type] = Get(type) + delta;
         resourceSliders[type].value = resources[type];
+        Debug.Log($"ResourceManager: {type} changed by {delta}, new value: {resources[type]}");
         OnResourceChanged?.Invoke(type, resources[type]);
     }
 }
