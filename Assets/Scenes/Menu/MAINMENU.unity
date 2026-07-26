@@ -131,6 +131,7 @@ GameObject:
   - component: {fileID: 122804629}
   - component: {fileID: 122804628}
   - component: {fileID: 122804627}
+  - component: {fileID: 122804630}
   m_Layer: 5
   m_Name: Quit
   m_TagString: Untagged
@@ -155,7 +156,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: -0.00033569, y: -190}
+  m_AnchoredPosition: {x: 0, y: -200}
   m_SizeDelta: {x: 508.7934, y: 167.9544}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &122804627
@@ -252,6 +253,18 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 122804625}
   m_CullTransparentMesh: 1
+--- !u!114 &122804630
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 122804625}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 4d21010a2a3549c4ca317bc08d9dac3a, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::QuitButton
 --- !u!1 &531793490
 GameObject:
   m_ObjectHideFlags: 0
@@ -264,6 +277,7 @@ GameObject:
   - component: {fileID: 531793494}
   - component: {fileID: 531793493}
   - component: {fileID: 531793492}
+  - component: {fileID: 531793495}
   m_Layer: 5
   m_Name: Play
   m_TagString: Untagged
@@ -288,7 +302,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: -0.00045776, y: 193}
+  m_AnchoredPosition: {x: 0, y: 40}
   m_SizeDelta: {x: 508.7934, y: 167.9544}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &531793492
@@ -373,6 +387,18 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 531793490}
   m_CullTransparentMesh: 1
+--- !u!114 &531793495
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 531793490}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8eb68261be04dd449ab2152b4844c4c5, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: '::'
 --- !u!1 &1358823654
 GameObject:
   m_ObjectHideFlags: 0
@@ -723,11 +749,11 @@ RectTransform:
   m_Children: []
   m_Father: {fileID: 1438955243}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
-  m_AnchorMin: {x: 0.5, y: 0.5}
-  m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: 0, y: 717}
-  m_SizeDelta: {x: 955.3672, y: 253.2479}
-  m_Pivot: {x: 0.5, y: 0.5}
+  m_AnchorMin: {x: 0.5, y: 1}
+  m_AnchorMax: {x: 0.5, y: 1}
+  m_AnchoredPosition: {x: 0, y: -50}
+  m_SizeDelta: {x: 955.3672, y: 253.24792}
+  m_Pivot: {x: 0.5, y: 1}
 --- !u!114 &1564229240
 MonoBehaviour:
   m_ObjectHideFlags: 0

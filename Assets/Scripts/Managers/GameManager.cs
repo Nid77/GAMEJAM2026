@@ -6,6 +6,7 @@ public class GameManager : MonoBehaviour
     public static GameManager Instance { get; private set; }
 
     [SerializeField] private float totalCountdown = 300f; // durée totale de la partie
+    [SerializeField] private GameObject gameOverPanel; // 
     private float currentTime;
     public bool IsGameOver { get; private set; }
 
@@ -41,8 +42,26 @@ public class GameManager : MonoBehaviour
         OnGameOver?.Invoke();
     }
 
-    public void Quit()
+    public void GameOver()
     {
+        gameOverPanel.SetActive(true);
+    }
+
+    public void Quit()
+    {   
+        Debug.Log("Quitting game");
         Application.Quit();
+    }
+
+    public void Restart()
+    {
+        Debug.Log("Restarting game");
+        UnityEngine.SceneManagement.SceneManager.LoadScene(UnityEngine.SceneManagement.SceneManager.GetActiveScene().name);
+    }
+
+    public void MainMenu()
+    {
+        Debug.Log("Returning to main menu");
+        UnityEngine.SceneManagement.SceneManager.LoadScene("MainMenu");
     }
 }

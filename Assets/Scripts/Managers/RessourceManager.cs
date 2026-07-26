@@ -48,5 +48,14 @@ public class ResourceManager : MonoBehaviour
         resources[type] = Get(type) + delta;
         resourceSliders[type].value = resources[type];
         OnResourceChanged?.Invoke(type, resources[type]);
+        GameOverCheck();
+    }
+
+    public void GameOverCheck()
+    {
+        if (Get(ResourceType.Money) <= 0 || Get(ResourceType.Population) <= 0 || Get(ResourceType.Time) <= 0)
+        {
+            GameManager.Instance.GameOver();
+        }
     }
 }
