@@ -14,7 +14,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::RandomEventData
   questionText: Use recycled office paper as wall insulation?
   yesEffects:
-  - type: 0
+  - type: 2
     amount: 1
-  - type: 0
+  - type: 1
     amount: -1

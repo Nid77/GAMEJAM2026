@@ -14,7 +14,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::RandomEventData
   questionText: Use counterfeit spare parts to fix broken machines?
   yesEffects:
-  - type: 0
+  - type: 1
     amount: 1
   - type: 0
     amount: -1

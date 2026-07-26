@@ -49,7 +49,6 @@ public class EventPopupUI : MonoBehaviour
         questionText.text = data.questionText;
         timeRemaining = cooldownDuration;
         eventActive = true;
-        timeRemaining = cooldownDuration;
     }
 
     private void Answer(bool yes)

@@ -14,7 +14,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::RandomEventData
   questionText: Replace elevators with slides to save time?
   yesEffects:
-  - type: 0
+  - type: 1
     amount: 1
   - type: 0
     amount: -1
