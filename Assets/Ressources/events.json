@@ -2,7 +2,7 @@
     {
         "questionText": "Use recycled office paper as wall insulation?",
         "yesEffects": [
-            { "resource": "NaturalResources", "amount": 1 },
+            { "resource": "Population", "amount": 1 },
             { "resource": "Time", "amount": -1 }
         ]
     },
@@ -17,20 +17,20 @@
         "questionText": "Sell radioactive waste as \"high-tech cat litter\"?",
         "yesEffects": [
             { "resource": "Money", "amount": 1 },
-            { "resource": "NaturalResources", "amount": -1 }
+            { "resource": "Population", "amount": -1 }
         ]
     },
     {
         "questionText": "Ban the word \"Climate\" company-wide to reduce stress?",
         "yesEffects": [
             { "resource": "Time", "amount": 1 },
-            { "resource": "NaturalResources", "amount": -1 }
+            { "resource": "Population", "amount": -1 }
         ]
     },
     {
         "questionText": "Replace company cars with sail-powered carts?",
         "yesEffects": [
-            { "resource": "NaturalResources", "amount": 1 },
+            { "resource": "Population", "amount": 1 },
             { "resource": "Time", "amount": -1 }
         ]
     },
@@ -38,7 +38,7 @@
         "questionText": "Plant plastic trees so they don’t lose leaves in winter?",
         "yesEffects": [
             { "resource": "Time", "amount": 1 },
-            { "resource": "NaturalResources", "amount": -1 }
+            { "resource": "Population", "amount": -1 }
         ]
     },
     {
@@ -52,7 +52,7 @@
         "questionText": "Dump industrial waste directly into the river at night?",
         "yesEffects": [
             { "resource": "Money", "amount": 1 },
-            { "resource": "NaturalResources", "amount": -1 }
+            { "resource": "Population", "amount": -1 }
         ]
     },
     {
@@ -66,14 +66,14 @@
         "questionText": "Clear a protected forest to build a new Data Center?",
         "yesEffects": [
             { "resource": "Money", "amount": 1 },
-            { "resource": "NaturalResources", "amount": -1 }
+            { "resource": "Population", "amount": -1 }
         ]
     },
     {
         "questionText": "Launch an aggressive \"Greenwashing\" marketing campaign?",
         "yesEffects": [
             { "resource": "Money", "amount": 1 },
-            { "resource": "NaturalResources", "amount": -1 }
+            { "resource": "Population", "amount": -1 }
         ]
     },
     {

@@ -46,8 +46,11 @@ public class RandomEventManager : MonoBehaviour
 
         if (yes)
         {
-            foreach (var effect in currentEvent.yesEffects)
+            foreach (var effect in currentEvent.yesEffects){
+                Debug.Log($"RandomEventManager: Applying YES effect {effect.type} {effect.amount}");
                 ResourceManager.Instance.Modify(effect.type, effect.amount);
+            }
+                
         }
         // "non" → rien
 

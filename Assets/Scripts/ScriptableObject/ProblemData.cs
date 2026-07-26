@@ -1,6 +1,7 @@
 using UnityEngine;
 using System.Collections.Generic;
 using UnityEngine.UI;
+using Newtonsoft.Json;
 
 [CreateAssetMenu(fileName = "ProblemData", menuName = "Game/ProblemData")]
 public class ProblemData : ScriptableObject
@@ -23,6 +24,7 @@ public class ProblemAnswer
 [System.Serializable]
 public class ResourceCost
 {
+    [JsonProperty("resource")]
     public ResourceType type;
     public float amount;
 }

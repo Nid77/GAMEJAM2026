@@ -16,5 +16,5 @@ MonoBehaviour:
   yesEffects:
   - type: 0
     amount: 1
-  - type: 0
+  - type: 1
     amount: -1

@@ -14,7 +14,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::RandomEventData
   questionText: "Plant plastic trees so they don\u2019t lose leaves in winter?"
   yesEffects:
-  - type: 0
+  - type: 1
     amount: 1
-  - type: 0
+  - type: 2
     amount: -1
