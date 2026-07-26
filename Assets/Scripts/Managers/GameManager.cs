@@ -40,7 +40,9 @@ public class GameManager : MonoBehaviour
     public void EndGame()
     {
         IsGameOver = true;
+
         OnGameOver?.Invoke();
+        UnityEngine.SceneManagement.SceneManager.LoadScene("Ending");
     }
 
     public void GameOver()

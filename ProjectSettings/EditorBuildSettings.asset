@@ -10,6 +10,9 @@ EditorBuildSettings:
     guid: bff41e96340f7384087797c8de8759c5
   - enabled: 1
     path: Assets/Scenes/Menu/Game.unity
-    guid: 968e55a959d1a634083214ced2f30a5a
+    guid: eaa291d20cc5a7e4f8c36afd67fd87cb
+  - enabled: 1
+    path: Assets/Scenes/Menu/Ending.unity
+    guid: ccf625362162acf468811ff22954bd93
   m_configObjects:
     com.unity.input.settings.actions: {fileID: -944628639613478452, guid: 2bcd2660ca9b64942af0de543d8d7100, type: 3}

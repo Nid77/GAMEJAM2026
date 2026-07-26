@@ -7,6 +7,6 @@ public class MainMenuButton : MonoBehaviour, IPointerClickHandler
     public void OnPointerClick(PointerEventData eventData)
     {
         SoundManager.Instance.Play(SoundManager.Instance.clickSound);
-        GameManager.Instance.MainMenu();
+        UnityEngine.SceneManagement.SceneManager.LoadScene("MainMenu");
     }
 }

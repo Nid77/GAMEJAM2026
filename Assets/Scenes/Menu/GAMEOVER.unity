@@ -403,6 +403,8 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::GameManager
   totalCountdown: 300
+  gameOverPanel: {fileID: 0}
+  gameOverSound: {fileID: 0}
 --- !u!4 &774851762
 Transform:
   m_ObjectHideFlags: 0
