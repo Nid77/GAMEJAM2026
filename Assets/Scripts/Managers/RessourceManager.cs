@@ -45,27 +45,17 @@ public class ResourceManager : MonoBehaviour
 
     public void Modify(ResourceType type, float delta)
     {
-
-        switch (type)
+        float maxValue = type switch
         {
-            case ResourceType.Money:
-                if (Get(ResourceType.Money) + delta > startingMoney)
-                    return;
-                break;
-            case ResourceType.Population:
-                if (Get(ResourceType.Population) + delta > startingPopulation)
-                    return;
-                break;
-            case ResourceType.Time:
-                if (Get(ResourceType.Time) + delta > startingTime)
-                    return;
-                break;
-            default:
-                break;
-        }
+            ResourceType.Money => startingMoney,
+            ResourceType.Population => startingPopulation,
+            ResourceType.Time => startingTime,
+            _ => startingMoney
+        };
 
-        resources[type] = Get(type) + delta;
+        resources[type] = Mathf.Clamp(Get(type) + delta, 0f, maxValue);
         resourceSliders[type].value = resources[type];
+
         Debug.Log($"ResourceManager: {type} changed by {delta}, new value: {resources[type]}");
         OnResourceChanged?.Invoke(type, resources[type]);
         GameOverCheck();
