@@ -21,13 +21,14 @@ public class EventPopupUI : MonoBehaviour
         panel.Hide();
         yesButton.onClick.AddListener(() => Answer(true));
         noButton.onClick.AddListener(() => Answer(false));
+        cooldownDuration = RandomEventManager.Instance != null ? RandomEventManager.Instance.cooldownDuration : cooldownDuration;
         timeRemaining = cooldownDuration;
     }
 
     private void Update()
     {
         if (!eventActive) { panel.Hide(); return; }
-        if (TabManager.CurrentTab != null && TabManager.CurrentTab.panel == panel)
+       
             panel.Show();
 
         timeRemaining -= Time.deltaTime;
@@ -35,8 +36,11 @@ public class EventPopupUI : MonoBehaviour
         if (cooldownSlider != null)
             cooldownSlider.value = timeRemaining / cooldownDuration;
         
-        if (timeRemaining <= 0f)
+        if (timeRemaining <= 0f){
+            RandomEventManager.Instance.Answer(false); // "non" par défaut
             panel.Hide();
+        }
+            
     }
 
     // Branché sur RandomEventManager.OnNewEvent dans UIManager
@@ -57,6 +61,6 @@ public class EventPopupUI : MonoBehaviour
     private void Close()
     {
         eventActive = false;
-        TabManager.ShowFirstTab(); // revenir à l'onglet principal
+        // TabManager.ShowFirstTab(); // revenir à l'onglet principal
     }
 }

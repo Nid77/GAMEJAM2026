@@ -8,7 +8,7 @@ public class RandomEventManager : MonoBehaviour
     public static RandomEventManager Instance { get; private set; }
 
     [SerializeField] private List<RandomEventData> eventPool;
-    [SerializeField] private float cooldownDuration = 15f;
+    [SerializeField] public float cooldownDuration = 15f;
 
     private float cooldownTimer;
     private float timeWhenQuestionAppeared;
@@ -39,9 +39,10 @@ public class RandomEventManager : MonoBehaviour
     {
         float elapsed = Time.time - timeWhenQuestionAppeared;
         float penalty = cooldownDuration - elapsed; // "temps total max - temps mis"
+        
+        if(penalty <=0f) { penalty = cooldownDuration; } // si le joueur répond après le temps imparti, on applique la pénalité maximale
 
-        if (penalty > 0f)
-            GameManager.Instance.SubtractTime(penalty);
+        GameManager.Instance.SubtractTime(penalty);
 
         if (yes)
         {

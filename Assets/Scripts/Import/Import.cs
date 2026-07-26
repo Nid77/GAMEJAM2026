@@ -1,43 +1,47 @@
-// using UnityEditor;
-// using UnityEngine;
-// using System.IO;
-// using System.Collections.Generic;
-// using System;
-// using Newtonsoft;
-// using Newtonsoft.Json.Linq;
+#if UNITY_EDITOR
 
-// public static class EventImporter
-// {
-//     //[MenuItem("Tools/Import Events")]
-//     public static void Import()
-//     {
-//         var json = File.ReadAllText("Assets/Ressources/events.json");
+using UnityEditor;
+using UnityEngine;
+using System.IO;
+using System.Collections.Generic;
+using System;
+using Newtonsoft;
+using Newtonsoft.Json.Linq;
 
-//         var rawList = Newtonsoft.Json.JsonConvert.DeserializeObject<List<JObject>>(json);
+public static class EventImporter
+{
+    [MenuItem("Tools/Import Events")]
+    public static void Import()
+    {
+        var json = File.ReadAllText("Assets/Ressources/events.json");
 
-//         var list = new List<RandomEventData>();
+        var rawList = Newtonsoft.Json.JsonConvert.DeserializeObject<List<JObject>>(json);
 
-//         foreach (var obj in rawList)
-//         {
-//             var asset = ScriptableObject.CreateInstance<RandomEventData>();
-//             Newtonsoft.Json.JsonConvert.PopulateObject(obj.ToString(), asset);
-//             list.Add(asset);
-//         }
+        var list = new List<RandomEventData>();
 
-//         var directoryPath = "Assets/Data/RandomEventData";
-//         Directory.CreateDirectory(directoryPath);
+        foreach (var obj in rawList)
+        {
+            var asset = ScriptableObject.CreateInstance<RandomEventData>();
+            Newtonsoft.Json.JsonConvert.PopulateObject(obj.ToString(), asset);
+            list.Add(asset);
+        }
 
-//         foreach (var e in list)
-//         {
-//             var asset = ScriptableObject.CreateInstance<RandomEventData>();
-//             asset.questionText = e.questionText;
-//             asset.yesEffects = e.yesEffects;
+        var directoryPath = "Assets/Data/RandomEventData";
+        Directory.CreateDirectory(directoryPath);
 
-//             var fileName = string.Concat(e.questionText.Split(Path.GetInvalidFileNameChars()));
-//             AssetDatabase.CreateAsset(asset, $"{directoryPath}/{fileName}.asset");
-//         }
+        foreach (var e in list)
+        {
+            var asset = ScriptableObject.CreateInstance<RandomEventData>();
+            asset.questionText = e.questionText;
+            asset.yesEffects = e.yesEffects;
 
-//         AssetDatabase.SaveAssets();
-//         AssetDatabase.Refresh();
-//     }
-// }
+            var fileName = string.Concat(e.questionText.Split(Path.GetInvalidFileNameChars()));
+            AssetDatabase.CreateAsset(asset, $"{directoryPath}/{fileName}.asset");
+        }
+
+        AssetDatabase.SaveAssets();
+        AssetDatabase.Refresh();
+    }
+}
+
+#endif
